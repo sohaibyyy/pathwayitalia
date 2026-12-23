@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf8"><style>
+@font-face{font-family:PF;src:url(a/playfair-display-latin-wght-normal.woff2);font-weight:400 900}
+@font-face{font-family:DM;src:url(a/dm-sans-latin-wght-normal.woff2);font-weight:100 1000}
+@font-face{font-family:HW;src:url(a/NothingYouCouldDo-Regular.ttf)}
+@font-face{font-family:MO;src:url(a/IBMPlexMono-Regular.ttf)}@font-face{font-family:MO;font-weight:700;src:url(a/IBMPlexMono-Bold.ttf)}
+:root{--ivory:#f7f2e8;--sand:#e9dfcc;--ocean:#2f4f5a;--deep:#223a43;--ink:#2b2420;--soft:#5a4f47;--yel:#efe06a;--ter:#b5603c;--terd:#a04f2e;--pink:#d2457a;--sage:#47694d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--ocean);font-family:DM;color:var(--ink);-webkit-font-smoothing:antialiased}
+#sky,#world{position:absolute;left:0;top:0}#sky{width:1080px;height:1920px}
+#world{transform-origin:0 0}#world>svg{position:absolute;overflow:visible;left:0;top:0}
+.sc{position:absolute;width:1080px;height:1920px;transform-origin:540px 1180px}
+.sc *{position:absolute}.sc span,.sc b,.sc i{position:static}
+img{display:block}
+.num,.verb,.big{font-family:PF;font-weight:900;line-height:1;white-space:nowrap;letter-spacing:-.025em;font-feature-settings:"lnum"}
+.ln{overflow:hidden;white-space:nowrap}.ln>div{position:relative}
+.sup{font-weight:700;letter-spacing:-.02em;line-height:1.12;white-space:nowrap}
+.strip{white-space:nowrap;font-weight:700;letter-spacing:-.02em;line-height:1;padding:17px 26px 21px;background:var(--ivory);color:var(--ink);box-shadow:4px 9px 16px rgba(20,18,15,.3)}
+.strip.y{background:var(--yel)}.strip.t{background:var(--terd);color:var(--ivory)}.strip.d{background:var(--deep);color:var(--ivory)}
+.paper{background:#fbf8f1;box-shadow:6px 14px 26px rgba(20,18,15,.34)}
+.grain{background-image:url(a/grain.png);background-size:1024px;inset:0;position:absolute;pointer-events:none}
+</style></head><body><div id="sky"></div><div id="world"></div>
+<script src="a/gsap.min.js"></script><script src="data.js"></script><script>Promise.all(["900 20px PF","500 20px PF","700 20px DM","900 20px DM","20px HW","700 20px MO","20px MO"].map(f=>document.fonts.load(f))).then(()=>{const s=document.createElement("script");s.src="film.js";document.body.appendChild(s)})</script></body></html>
